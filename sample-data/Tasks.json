@@ -1,0 +1,256 @@
+{
+  "records": [
+    {
+      "id": "recTSK00000000001",
+      "createdTime": "2026-02-04T09:30:00.000Z",
+      "fields": {
+        "Title": "Menu data model",
+        "Project": [
+          "recPRJ00000000001"
+        ],
+        "Assignee": [
+          "recPPL00000000002"
+        ],
+        "Status": "Done",
+        "Hours": 14,
+        "Due Date": "2026-09-10",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000002",
+      "createdTime": "2026-02-05T09:30:00.000Z",
+      "fields": {
+        "Title": "Checkout flow",
+        "Project": [
+          "recPRJ00000000001"
+        ],
+        "Assignee": [
+          "recPPL00000000002"
+        ],
+        "Status": "Doing",
+        "Hours": 22.5,
+        "Due Date": "2026-12-18"
+      }
+    },
+    {
+      "id": "recTSK00000000003",
+      "createdTime": "2026-02-06T09:30:00.000Z",
+      "fields": {
+        "Title": "Product page design",
+        "Project": [
+          "recPRJ00000000001"
+        ],
+        "Assignee": [
+          "recPPL00000000003"
+        ],
+        "Status": "Done",
+        "Hours": 18,
+        "Due Date": "2026-09-25",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000004",
+      "createdTime": "2026-02-07T09:30:00.000Z",
+      "fields": {
+        "Title": "Payment provider setup",
+        "Project": [
+          "recPRJ00000000001"
+        ],
+        "Assignee": [
+          "recPPL00000000001"
+        ],
+        "Status": "To do",
+        "Due Date": "2027-01-08"
+      }
+    },
+    {
+      "id": "recTSK00000000005",
+      "createdTime": "2026-02-08T09:30:00.000Z",
+      "fields": {
+        "Title": "Discovery workshop",
+        "Project": [
+          "recPRJ00000000002"
+        ],
+        "Assignee": [
+          "recPPL00000000001"
+        ],
+        "Status": "Done",
+        "Hours": 6,
+        "Due Date": "2026-12-02",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000006",
+      "createdTime": "2026-02-09T09:30:00.000Z",
+      "fields": {
+        "Title": "Calendar sync",
+        "Project": [
+          "recPRJ00000000003"
+        ],
+        "Assignee": [
+          "recPPL00000000002"
+        ],
+        "Status": "Doing",
+        "Hours": 12.25,
+        "Due Date": "2026-12-20"
+      }
+    },
+    {
+      "id": "recTSK00000000007",
+      "createdTime": "2026-02-10T09:30:00.000Z",
+      "fields": {
+        "Title": "Booking form",
+        "Project": [
+          "recPRJ00000000003"
+        ],
+        "Assignee": [
+          "recPPL00000000002"
+        ],
+        "Status": "Done",
+        "Hours": 9,
+        "Due Date": "2026-11-04",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000008",
+      "createdTime": "2026-02-11T09:30:00.000Z",
+      "fields": {
+        "Title": "SMS reminders",
+        "Project": [
+          "recPRJ00000000003"
+        ],
+        "Status": "To do"
+      }
+    },
+    {
+      "id": "recTSK00000000009",
+      "createdTime": "2026-02-12T09:30:00.000Z",
+      "fields": {
+        "Title": "Email templates",
+        "Project": [
+          "recPRJ00000000004"
+        ],
+        "Assignee": [
+          "recPPL00000000004"
+        ],
+        "Status": "Done",
+        "Hours": 8,
+        "Due Date": "2026-06-20",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000010",
+      "createdTime": "2026-02-13T09:30:00.000Z",
+      "fields": {
+        "Title": "Send schedule",
+        "Project": [
+          "recPRJ00000000004"
+        ],
+        "Assignee": [
+          "recPPL00000000004"
+        ],
+        "Status": "Done",
+        "Hours": 11.5,
+        "Due Date": "2026-06-28",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000011",
+      "createdTime": "2026-02-14T09:30:00.000Z",
+      "fields": {
+        "Title": "Photo import",
+        "Project": [
+          "recPRJ00000000005"
+        ],
+        "Assignee": [
+          "recPPL00000000005"
+        ],
+        "Status": "Done",
+        "Hours": 15,
+        "Due Date": "2026-04-02",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000012",
+      "createdTime": "2026-02-15T09:30:00.000Z",
+      "fields": {
+        "Title": "Catalogue layout",
+        "Project": [
+          "recPRJ00000000005"
+        ],
+        "Assignee": [
+          "recPPL00000000003"
+        ],
+        "Status": "Done",
+        "Hours": 21,
+        "Due Date": "2026-04-15",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000013",
+      "createdTime": "2026-02-16T09:30:00.000Z",
+      "fields": {
+        "Title": "Search and filters",
+        "Project": [
+          "recPRJ00000000005"
+        ],
+        "Assignee": [
+          "recPPL00000000005"
+        ],
+        "Status": "Done",
+        "Hours": 7.75,
+        "Due Date": "2026-04-22",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000014",
+      "createdTime": "2026-02-17T09:30:00.000Z",
+      "fields": {
+        "Title": "Timetable embed",
+        "Project": [
+          "recPRJ00000000007"
+        ],
+        "Assignee": [
+          "recPPL00000000002"
+        ],
+        "Status": "Done",
+        "Hours": 13,
+        "Due Date": "2025-11-20",
+        "Done": true
+      }
+    },
+    {
+      "id": "recTSK00000000015",
+      "createdTime": "2026-02-18T09:30:00.000Z",
+      "fields": {
+        "Title": "Colour tokens",
+        "Project": [
+          "recPRJ00000000008"
+        ],
+        "Assignee": [
+          "recPPL00000000003"
+        ],
+        "Status": "Doing",
+        "Hours": 4.5,
+        "Due Date": "2027-01-12"
+      }
+    },
+    {
+      "id": "recTSK00000000016",
+      "createdTime": "2026-02-19T09:30:00.000Z",
+      "fields": {
+        "Title": "Unsorted idea: referral scheme",
+        "Status": "To do"
+      }
+    }
+  ]
+}

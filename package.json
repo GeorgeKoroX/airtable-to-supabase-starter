@@ -1,0 +1,21 @@
+{
+  "name": "airtable-to-supabase-starter",
+  "version": "1.0.0",
+  "description": "A small, repeatable Airtable to Supabase (Postgres) migration: API load, upsert on legacy_id, and a validation script.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down -v",
+    "schema": "node src/cli.js schema",
+    "migrate": "node src/cli.js migrate",
+    "validate": "node src/cli.js validate",
+    "attachments": "node src/cli.js attachments",
+    "demo": "node src/cli.js schema && node src/cli.js migrate --sample && node src/cli.js validate --sample",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

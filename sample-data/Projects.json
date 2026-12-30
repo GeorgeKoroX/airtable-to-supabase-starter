@@ -1,0 +1,203 @@
+{
+  "records": [
+    {
+      "id": "recPRJ00000000001",
+      "createdTime": "2026-01-15T09:30:00.000Z",
+      "fields": {
+        "Name": "Online ordering site",
+        "Client": [
+          "recCLT00000000001"
+        ],
+        "Status": "In progress",
+        "Start Date": "2026-09-01",
+        "Budget Hours": 120,
+        "Team": [
+          "recPPL00000000001",
+          "recPPL00000000002",
+          "recPPL00000000003"
+        ],
+        "Tags": [
+          "web",
+          "e-commerce"
+        ],
+        "Tasks": [
+          "recTSK00000000001",
+          "recTSK00000000002",
+          "recTSK00000000003",
+          "recTSK00000000004"
+        ],
+        "Hours Logged": 54.5,
+        "Hours Remaining": 65.5,
+        "Brief": [
+          {
+            "id": "attBRF00000000001",
+            "url": "https://example.com/expiring-link/brief.pdf",
+            "filename": "Ordering site brief.pdf",
+            "size": 48213,
+            "type": "application/pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "recPRJ00000000002",
+      "createdTime": "2026-01-16T09:30:00.000Z",
+      "fields": {
+        "Name": "Loyalty card app",
+        "Client": [
+          "recCLT00000000001"
+        ],
+        "Status": "Planned",
+        "Start Date": "2027-01-15",
+        "Budget Hours": 80,
+        "Team": [
+          "recPPL00000000001",
+          "recPPL00000000004"
+        ],
+        "Tags": [
+          "mobile"
+        ],
+        "Tasks": [
+          "recTSK00000000005"
+        ],
+        "Hours Logged": 6,
+        "Hours Remaining": 74
+      }
+    },
+    {
+      "id": "recPRJ00000000003",
+      "createdTime": "2026-01-17T09:30:00.000Z",
+      "fields": {
+        "Name": "Appointment booking",
+        "Client": [
+          "recCLT00000000002"
+        ],
+        "Status": "In progress",
+        "Start Date": "2026-10-12",
+        "Budget Hours": 60,
+        "Team": [
+          "recPPL00000000001",
+          "recPPL00000000002"
+        ],
+        "Tags": [
+          "web",
+          "integrations"
+        ],
+        "Tasks": [
+          "recTSK00000000006",
+          "recTSK00000000007",
+          "recTSK00000000008"
+        ],
+        "Hours Logged": 21.25,
+        "Hours Remaining": 38.75
+      }
+    },
+    {
+      "id": "recPRJ00000000004",
+      "createdTime": "2026-01-18T09:30:00.000Z",
+      "fields": {
+        "Name": "Patient reminder emails",
+        "Client": [
+          "recCLT00000000002"
+        ],
+        "Status": "Done",
+        "Start Date": "2026-06-03",
+        "Budget Hours": 24.5,
+        "Team": [
+          "recPPL00000000004"
+        ],
+        "Tags": [
+          "automation"
+        ],
+        "Tasks": [
+          "recTSK00000000009",
+          "recTSK00000000010"
+        ],
+        "Hours Logged": 19.5,
+        "Hours Remaining": 5
+      }
+    },
+    {
+      "id": "recPRJ00000000005",
+      "createdTime": "2026-01-19T09:30:00.000Z",
+      "fields": {
+        "Name": "Product catalogue",
+        "Client": [
+          "recCLT00000000003"
+        ],
+        "Status": "Done",
+        "Start Date": "2026-03-20",
+        "Budget Hours": 40,
+        "Team": [
+          "recPPL00000000003",
+          "recPPL00000000005"
+        ],
+        "Tags": [
+          "web"
+        ],
+        "Tasks": [
+          "recTSK00000000011",
+          "recTSK00000000012",
+          "recTSK00000000013"
+        ],
+        "Hours Logged": 43.75,
+        "Hours Remaining": -3.75
+      }
+    },
+    {
+      "id": "recPRJ00000000006",
+      "createdTime": "2026-01-20T09:30:00.000Z",
+      "fields": {
+        "Name": "Showroom kiosk",
+        "Client": [
+          "recCLT00000000003"
+        ],
+        "Status": "Planned",
+        "Hours Logged": 0
+      }
+    },
+    {
+      "id": "recPRJ00000000007",
+      "createdTime": "2026-01-21T09:30:00.000Z",
+      "fields": {
+        "Name": "Class timetable widget",
+        "Client": [
+          "recCLT00000000004"
+        ],
+        "Status": "Done",
+        "Start Date": "2025-11-05",
+        "Budget Hours": 16,
+        "Team": [
+          "recPPL00000000002"
+        ],
+        "Tags": [
+          "web",
+          "widget"
+        ],
+        "Tasks": [
+          "recTSK00000000014"
+        ],
+        "Hours Logged": 13,
+        "Hours Remaining": 3
+      }
+    },
+    {
+      "id": "recPRJ00000000008",
+      "createdTime": "2026-01-22T09:30:00.000Z",
+      "fields": {
+        "Name": "Internal style guide",
+        "Status": "In progress",
+        "Start Date": "2026-11-01",
+        "Budget Hours": 30,
+        "Team": [
+          "recPPL00000000003"
+        ],
+        "Tasks": [
+          "recTSK00000000015"
+        ],
+        "Hours Logged": 4.5,
+        "Hours Remaining": 25.5
+      }
+    }
+  ]
+}

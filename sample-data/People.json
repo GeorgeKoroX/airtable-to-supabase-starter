@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "id": "recPPL00000000001",
+      "createdTime": "2026-01-05T09:30:00.000Z",
+      "fields": {
+        "Name": "Maya Lindqvist",
+        "Email": "maya@agency.example",
+        "Role": "Project lead"
+      }
+    },
+    {
+      "id": "recPPL00000000002",
+      "createdTime": "2026-01-06T09:30:00.000Z",
+      "fields": {
+        "Name": "Tomas Ferreira",
+        "Email": "tomas@agency.example",
+        "Role": "Developer"
+      }
+    },
+    {
+      "id": "recPPL00000000003",
+      "createdTime": "2026-01-07T09:30:00.000Z",
+      "fields": {
+        "Name": "Priya Raman",
+        "Email": "priya@agency.example",
+        "Role": "Designer"
+      }
+    },
+    {
+      "id": "recPPL00000000004",
+      "createdTime": "2026-01-08T09:30:00.000Z",
+      "fields": {
+        "Name": "Jonas Weber",
+        "Email": "jonas@agency.example",
+        "Role": "Developer"
+      }
+    },
+    {
+      "id": "recPPL00000000005",
+      "createdTime": "2026-01-09T09:30:00.000Z",
+      "fields": {
+        "Name": "Elena Sorokina",
+        "Email": "elena@agency.example"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "id": "recCLT00000000001",
+      "createdTime": "2026-01-05T09:30:00.000Z",
+      "fields": {
+        "Name": "Northwind Bakery",
+        "Email": "hello@northwind-bakery.example",
+        "Website": "https://northwind-bakery.example",
+        "Status": "Active",
+        "Projects": [
+          "recPRJ00000000001",
+          "recPRJ00000000002"
+        ],
+        "Project Count": 2
+      }
+    },
+    {
+      "id": "recCLT00000000002",
+      "createdTime": "2026-01-06T09:30:00.000Z",
+      "fields": {
+        "Name": "Harbor Dental",
+        "Email": "office@harbor-dental.example",
+        "Website": "https://harbor-dental.example",
+        "Status": "Active",
+        "Projects": [
+          "recPRJ00000000003",
+          "recPRJ00000000004"
+        ],
+        "Project Count": 2
+      }
+    },
+    {
+      "id": "recCLT00000000003",
+      "createdTime": "2026-01-07T09:30:00.000Z",
+      "fields": {
+        "Name": "Pine & Oak Furniture",
+        "Email": "team@pineandoak.example",
+        "Status": "Paused",
+        "Projects": [
+          "recPRJ00000000005",
+          "recPRJ00000000006"
+        ],
+        "Project Count": 2
+      }
+    },
+    {
+      "id": "recCLT00000000004",
+      "createdTime": "2026-01-08T09:30:00.000Z",
+      "fields": {
+        "Name": "Lumen Yoga Studio",
+        "Email": "info@lumen-yoga.example",
+        "Website": "https://lumen-yoga.example",
+        "Status": "Former",
+        "Projects": [
+          "recPRJ00000000007"
+        ],
+        "Project Count": 1
+      }
+    }
+  ]
+}
